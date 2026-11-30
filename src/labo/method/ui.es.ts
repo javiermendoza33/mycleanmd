@@ -134,7 +134,7 @@ export const UI_ES: UI = {
     eyebrow: "Programas de telesalud",
     h1: "¿Qué te trae por aquí?",
     sub: (a) => `Todos los programas empiezan igual: análisis reales, un plan real y una profesional de salud que de verdad está pendiente. Disponible en ${a}.`,
-    imgAlt: "Un grupo diverso de mujeres de pie, muy juntas",
+    imgAlt: "Una mujer en el sofá de su casa, levantando la vista de su laptop",
   },
 
   program: {

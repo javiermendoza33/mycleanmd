@@ -14,7 +14,7 @@ export default function ProgramsView({ lang }: { lang: Lang }) {
         </div>
       </header>
       <section style={{ paddingBlock: 0 }}>
-        <div className="wrap"><div className="band" style={{ marginTop: 44 }}><img src="/labo/img/misc/testimonials.jpg" alt={t.programs.imgAlt} /></div></div>
+        <div className="wrap"><div className="band" style={{ marginTop: 44 }}><img src="/labo/shot-01.jpg" alt={t.programs.imgAlt} /></div></div>
       </section>
 
       <section>

@@ -138,7 +138,7 @@ export const UI_EN = {
     eyebrow: "Telehealth programs",
     h1: "What brings you here?",
     sub: (a: string) => `Every program starts the same way: real labs, a real plan, and a clinician who is actually watching. Available in ${a}.`,
-    imgAlt: "A diverse group of women standing close together",
+    imgAlt: "A woman on a sofa at home, looking up from her laptop",
   },
 
   program: {
