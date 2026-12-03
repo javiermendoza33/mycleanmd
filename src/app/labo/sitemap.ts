@@ -10,14 +10,14 @@ import { products } from "@/labo/clinic/products";
  * /sitemap.xml. URLs are written WITHOUT the /labo prefix for the same reason.
  */
 const BASE = `https://${PRACTICE.domain}`;
-const AT = new Date("2026-11-19");
+const AT = new Date("2026-12-02");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     { p: "", priority: 1.0 },
     { p: "/services", priority: 1.0 },
     ...availableServices.map((s) => ({ p: `/services/${s.slug}`, priority: 0.9 })),
-    { p: "/treatments", priority: 0.9 },
+    // /treatments left out Dec 2 2026: robots.txt disallows it, and Search Console flags a listed-but-blocked URL
     { p: "/shop", priority: 0.9 },
     ...products.map((x) => ({ p: `/shop/${x.slug}`, priority: 0.7 })),
     { p: "/booking", priority: 0.9 },
