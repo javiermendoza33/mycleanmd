@@ -109,6 +109,7 @@ export function MethodFooter() {
               <li><Link href={L("/signin")}>{h.signIn}</Link></li>
               <li><Link href={L(HEALTHIE.book)}>{h.book}</Link></li>
               <li><Link href={L("/programs")}>{h.startAnIntake}</Link></li>
+              <li><Link href="/tools/dosage-calculator">{lang === "es" ? "Calculadora de dosis" : "Dosage calculator"}</Link></li>
               <li><a href={`mailto:${METHOD.email}`}>{METHOD.email}</a></li>
               <li><LangSwitch pathname={pathname} className="mlang-foot" /></li>
             </ul>
