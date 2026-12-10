@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 };
 
 const TIPS = [
-  { h: "Check the vial", p: "Name, concentration and expiry date match your prescription label. Do not use a vial that looks cloudy unless your pharmacy said it should." },
+  { h: "Check the vial", p: "Name, concentration and expiration date match your prescription label. Do not use a vial that looks cloudy." },
   { h: "Use the syringe you were given", p: "The units here assume a U-100 insulin syringe, the kind supplied with compounded GLP-1 medication. A different syringe means a different reading." },
   { h: "Draw, then check again", p: "Draw to the units on your label, tap out air bubbles, and look at the mark at eye level before you inject." },
   { h: "Follow your directions", p: "Your clinician's instructions and the pharmacy label win over anything on this page, every time." },
