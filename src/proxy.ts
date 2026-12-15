@@ -45,7 +45,9 @@ export async function proxy(request: NextRequest) {
     }
     // www → apex, so one canonical host owns the index. Only applies to the
     // Clinic host — method.thelabomethod.com has no www variant.
-    if (host.startsWith('www.') || host === `method.${METHOD_HOST}`) {
+    // Dec 14 2026: the apex now points at Cuvo's LegitScript site, so method.thelabomethod.com SERVES our Method site
+    // (no redirect) — it is how Javier and Monika keep seeing it. Canonicals still name the apex.
+    if (host.startsWith('www.')) {
       const url = new URL(request.url)
       url.host = isMethod ? METHOD_HOST : CLINIC_HOST
       return NextResponse.redirect(url, 308)
