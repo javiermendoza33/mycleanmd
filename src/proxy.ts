@@ -38,6 +38,22 @@ export async function proxy(request: NextRequest) {
   const isMethod = METHOD_HOSTS.includes(host)
 
   if (isLabo || isMethod) {
+    // Dec 14 2026: method.thelabomethod.com is our private preview while LegitScript reviews Cuvo's site on the apex —
+    // HTTP Basic auth (any user name, password = METHOD_PREVIEW_PASSWORD). No env → closed, never open.
+    if (host === `method.${METHOD_HOST}`) {
+      const want = process.env.METHOD_PREVIEW_PASSWORD
+      const auth = request.headers.get('authorization') ?? ''
+      let pw = ''
+      if (auth.startsWith('Basic ')) {
+        try { const raw = atob(auth.slice(6)); pw = raw.slice(raw.indexOf(':') + 1) } catch {}
+      }
+      if (!want || pw !== want) {
+        return new NextResponse('Private preview', {
+          status: 401,
+          headers: { 'WWW-Authenticate': 'Basic realm="Private preview", charset="UTF-8"', 'X-Robots-Tag': 'noindex, nofollow', 'Cache-Control': 'no-store' },
+        })
+      }
+    }
     // Browsers that ask for the bare /favicon.ico get this host's brand mark (Nov 22 2026).
     if (path === '/favicon.ico') {
       const url = request.nextUrl.clone(); url.pathname = isMethod ? '/labo/method-favicon/favicon.ico' : '/labo/favicon/favicon.ico'
