@@ -10,7 +10,7 @@ const consult = EXTRA_PRICING[0];
 export const methodTermsSections: LegalSection[] = [
   {
     paragraphs: [
-      `These terms govern your use of ${METHOD.domain}, your account and the programs offered by ${METHOD.name} ("we", "us"). By creating an account or starting a program you agree to them, to our Privacy Policy, and to the disclaimers and telehealth consent at /legal. If you do not agree, do not use the service.`,
+      `These terms govern your use of ${METHOD.domain}, your account and the programs offered by ${METHOD.name}, the brand of ${METHOD.entity}, ${METHOD.entityNote} ("we", "us"). ${METHOD.manager} provides management services for the website, billing and support under a written agreement and does not practise medicine. By creating an account or starting a program you agree to them, to our Privacy Policy, and to the disclaimers and telehealth consent at /legal. If you do not agree, do not use the service.`,
     ],
   },
   {

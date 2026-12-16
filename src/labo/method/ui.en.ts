@@ -77,6 +77,8 @@ export const UI_EN = {
     injectables: "Injectables & laser",
     shop: "Skincare shop",
     rights: "All rights reserved.",
+    entity: (brand: string, entity: string, note: string, manager: string) =>
+      `${brand} is a brand of ${entity}, ${note}. Management services are provided by ${manager}.`,
     legalShort: "Legal",
     termsShort: "Terms",
     privacyShort: "Privacy",

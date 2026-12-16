@@ -126,6 +126,7 @@ export function MethodFooter() {
         <div className="mark" aria-hidden="true">{METHOD.name}</div>
         <div className="legal">
           <p>{c.FOOTER_DISCLAIMER}{h.englishOnly && <> {h.englishOnly}</>}</p>
+          <p>{h.entity(METHOD.name, METHOD.entity, METHOD.entityNote, METHOD.manager)}</p>
           <div className="row"><span>© {new Date().getFullYear()} {METHOD.name}. {h.rights}</span><span><Link href="/legal">{h.legalShort}</Link> · <Link href="/terms">{h.termsShort}</Link> · <Link href="/privacy-policy">{h.privacyShort}</Link> · <Link href="/sms">{h.smsShort}</Link> · <Link href="/accessibility">{h.a11yShort}</Link></span></div>
         </div>
       </div>

@@ -455,6 +455,12 @@ export const METHOD = {
   accent: "#6E3F99",
   tagline: "Hormone, weight and peptide care, online.",
   email: PRACTICE.email,
+  // Dec 16 2026: the legal entity behind the brand, for the footer, privacy and terms. The Labo Method is the clinical
+  // brand of Monika's practice (Dec 14 2026 decision); the MSO only manages. Carrier (10DLC / toll-free) and
+  // LegitScript reviewers read this line against the legal name on the registration — keep them identical.
+  entity: "All in Good Taste Cosmetic Clinic PLLC",
+  entityNote: "a Washington professional limited liability company",
+  manager: "Labo Management Company LLC",
 } as const;
 
 /** The plain "Telehealth" menu entry (Nov 21 2026) — appended after NAV in the desktop nav and the phone sheet; the
